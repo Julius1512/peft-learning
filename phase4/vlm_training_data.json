@@ -1,0 +1,23 @@
+[
+  {
+    "image": "images/sample1.jpg",
+    "conversations": [
+      {"from": "human", "value": "这张图片中有什么？"},
+      {"from": "gpt", "value": "图中可以看到一台笔记本电脑和一杯咖啡放在桌子上，背景是一个办公室环境。"}
+    ]
+  },
+  {
+    "image": "images/sample2.jpg",
+    "conversations": [
+      {"from": "human", "value": "描述这张图片的内容"},
+      {"from": "gpt", "value": "这张图片展示了一个公园场景，有绿色的草地、树木和一条小路。阳光透过树叶洒在地面上。"}
+    ]
+  },
+  {
+    "image": "images/sample3.jpg",
+    "conversations": [
+      {"from": "human", "value": "图中是什么动物？"},
+      {"from": "gpt", "value": "图中是一只橘色的猫，正趴在窗台上晒太阳，看起来非常惬意。"}
+    ]
+  }
+]

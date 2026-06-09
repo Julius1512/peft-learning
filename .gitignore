@@ -1,0 +1,30 @@
+# 模型权重和 adapter（太大，不上传 git）
+output/
+adapters/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 训练日志
+logs/
+runs/
+*.log
+
+# 数据集
+*.jsonl
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db

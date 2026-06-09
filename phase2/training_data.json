@@ -1,0 +1,27 @@
+[
+  {
+    "instruction": "请用Python写一个快速排序算法",
+    "input": "",
+    "output": "以下是Python实现的快速排序算法：\n\n```python\ndef quicksort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[len(arr) // 2]\n    left = [x for x in arr if x < pivot]\n    middle = [x for x in arr if x == pivot]\n    right = [x for x in arr if x > pivot]\n    return quicksort(left) + middle + quicksort(right)\n```\n\n这个实现的时间复杂度为O(n log n)，空间复杂度为O(n)。"
+  },
+  {
+    "instruction": "解释什么是PEFT",
+    "input": "",
+    "output": "PEFT（Parameter-Efficient Fine-Tuning，参数高效微调）是一类大模型微调技术，核心思想是：不修改预训练模型的全部参数，而是只训练一小部分额外参数来适配下游任务。\n\n主要方法包括：\n1. **LoRA（低秩适配）**：在权重矩阵旁插入低秩矩阵A和B，只训练A和B\n2. **QLoRA**：在LoRA基础上加上4-bit量化，进一步降低显存需求\n3. **Adapter**：在Transformer层间插入小型适配器网络\n4. **Prefix Tuning**：在输入前添加可训练的虚拟token\n\n优势：显存占用减少90%以上，训练速度快5-10倍，且避免了灾难性遗忘。"
+  },
+  {
+    "instruction": "写一首关于秋天的诗",
+    "input": "",
+    "output": "《秋思》\n\n秋风起兮白云飞，\n草木黄落兮雁南归。\n兰有秀兮菊有芳，\n怀佳人兮不能忘。\n\n落叶满阶红不扫，\n寒蝉凄切对长亭。\n谁念西风独自凉，\n萧萧黄叶闭疏窗。"
+  },
+  {
+    "instruction": "请总结以下文本的要点",
+    "input": "深度学习是机器学习的一个子集，它使用多层神经网络来学习数据的层次化表示。与传统的机器学习方法不同，深度学习可以自动从原始数据中提取特征，无需人工特征工程。近年来，深度学习在计算机视觉、自然语言处理和语音识别等领域取得了突破性进展。",
+    "output": "该文本的要点如下：\n1. 深度学习是机器学习的子集，使用多层神经网络\n2. 核心特点：自动学习数据的层次化表示\n3. 与传统方法的区别：无需人工特征工程\n4. 应用领域：计算机视觉、自然语言处理、语音识别\n5. 整体评价：在这些领域取得了突破性进展"
+  },
+  {
+    "instruction": "请将以下中文翻译成英文",
+    "input": "人工智能正在改变我们的生活方式，从智能手机到自动驾驶汽车，AI技术无处不在。",
+    "output": "Artificial intelligence is changing the way we live. From smartphones to self-driving cars, AI technology is everywhere."
+  }
+]
